@@ -75,7 +75,6 @@ object AiEngine {
             val options = LlmInference.LlmInferenceOptions.builder()
                 .setModelPath(modelFile.absolutePath)
                 .setMaxTokens(768)
-                .setTemperature(0.9f)
                 .build()
             val inference = LlmInference.createFromOptions(context, options)
             try {
